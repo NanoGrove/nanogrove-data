@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:28:02Z",
+  "updated_at": "2026-11-30T18:30:03Z",
   "treasury": {
     "total_donated": 39.7844,
     "tx_count": 192,
@@ -33,7 +33,7 @@
   },
   "weather": {
     "temp": 60,
-    "condition": "Clear",
+    "condition": "Mostly Clear",
     "rain_chance": 0,
     "precip_mm_hr": 0
   },
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "8m ago",
+      "time_ago": "10m ago",
       "active": true,
       "hash": "E9B6A1B20C996832786D3F3C6EAA9DA9621193C78B83CC09D560AC29C78B061E"
     },
@@ -61,7 +61,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "9m ago",
+      "time_ago": "11m ago",
       "active": false,
       "hash": "07C91C9A70B2BE6963B9246606509A62375822A1B527D5638DEAD0CF1446B6BB"
     },
@@ -72,7 +72,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "18m ago",
+      "time_ago": "20m ago",
       "active": false,
       "hash": "E2208362BF2EB39BE05A44EDE32CA4DDAA1030CC65CF58EBF4BD5FAA074FF72B"
     },
@@ -83,7 +83,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "59m ago",
+      "time_ago": "1h ago",
       "active": false,
       "hash": "EB42616A0B489E07DE7B524869288805A4469AC2ECFC30448426EE955CC4FF22"
     },
@@ -94,7 +94,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "59m ago",
+      "time_ago": "1h ago",
       "active": false,
       "hash": "D24946EBE68F3238011441FDF22AF7FED07E6E13A938596563C187B588860662"
     },
