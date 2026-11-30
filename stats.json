@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:54:02Z",
+  "updated_at": "2026-11-30T17:56:02Z",
   "treasury": {
     "total_donated": 39.4844,
     "tx_count": 189,
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "25m ago",
+      "time_ago": "27m ago",
       "active": true,
       "hash": "EB42616A0B489E07DE7B524869288805A4469AC2ECFC30448426EE955CC4FF22"
     },
@@ -61,7 +61,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "25m ago",
+      "time_ago": "27m ago",
       "active": false,
       "hash": "D24946EBE68F3238011441FDF22AF7FED07E6E13A938596563C187B588860662"
     },
@@ -72,7 +72,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "33m ago",
+      "time_ago": "35m ago",
       "active": false,
       "hash": "C6B4E2446C2ACA8CD7DCBE15FF3139FEE45347C4388FE6F0C6BBD7B6441C83EF"
     },
@@ -83,7 +83,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "33m ago",
+      "time_ago": "35m ago",
       "active": false,
       "hash": "3156FA853394280BE1DA84977DE31EA5947804B55C787BD73DA5719C2596872F"
     },
@@ -94,7 +94,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "35m ago",
+      "time_ago": "37m ago",
       "active": false,
       "hash": "F0A7693EC8953E1BBB586D034BE169F083E4FFB1379E6A6C0B6490126DF120DD"
     },
@@ -105,7 +105,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "35m ago",
+      "time_ago": "37m ago",
       "active": false,
       "hash": "8BA4A036BF699361F535C2A092CC1943F642AB76624B0156C07A2B15661AB72C"
     },
@@ -116,7 +116,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "36m ago",
+      "time_ago": "38m ago",
       "active": false,
       "hash": "FF1DC90E1A9CB34E47B205B57072E3013AB0A699A50CEC8867AB85F7A10BDF0A"
     },
