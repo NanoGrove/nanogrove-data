@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T18:36:02Z",
+  "updated_at": "2026-11-30T18:36:50Z",
   "treasury": {
-    "total_donated": 39.7844,
-    "tx_count": 192,
+    "total_donated": 39.8844,
+    "tx_count": 193,
     "courtesy_total": 2.0,
     "courtesy_count": 20
   },
@@ -19,7 +19,7 @@
   "feeder": {
     "tray_level": 0,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "13:19:23",
+    "last_dispensed_ago": "13:36:42",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -50,8 +50,19 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "16m ago",
+      "time_ago": "3s ago",
       "active": true,
+      "hash": "4B29CA469BDD7A1F538098A84BBBEF67410A88F2A00C8414BA092E44F11F2433"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "17m ago",
+      "active": false,
       "hash": "E9B6A1B20C996832786D3F3C6EAA9DA9621193C78B83CC09D560AC29C78B061E"
     },
     {
@@ -72,7 +83,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "26m ago",
+      "time_ago": "27m ago",
       "active": false,
       "hash": "E2208362BF2EB39BE05A44EDE32CA4DDAA1030CC65CF58EBF4BD5FAA074FF72B"
     },
@@ -141,17 +152,6 @@
       "time_ago": "1h ago",
       "active": false,
       "hash": "8BA4A036BF699361F535C2A092CC1943F642AB76624B0156C07A2B15661AB72C"
-    },
-    {
-      "addr": "nano_1udkdbd...u4r5s6",
-      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
-      "courtesy": false,
-      "amount": 0.1,
-      "garden_action": "Saved",
-      "feeder_action": "Dispensed",
-      "time_ago": "1h ago",
-      "active": false,
-      "hash": "FF1DC90E1A9CB34E47B205B57072E3013AB0A699A50CEC8867AB85F7A10BDF0A"
     }
   ]
 }
