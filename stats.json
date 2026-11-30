@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-15T17:30:02Z",
+  "updated_at": "2026-11-30T16:40:02Z",
   "treasury": {
-    "total_donated": 38.3844,
-    "tx_count": 178,
-    "courtesy_total": 1.9,
-    "courtesy_count": 19
+    "total_donated": 38.7844,
+    "tx_count": 182,
+    "courtesy_total": 2.0,
+    "courtesy_count": 20
   },
   "garden": {
-    "soil_moisture": 30,
+    "soil_moisture": 35,
     "valve_status": "closed",
-    "last_watered_ago": "Oct 27 18:23:32",
-    "last_watered_volume": 2.8,
+    "last_watered_ago": "Nov 21 21:57:05",
+    "last_watered_volume": 0.0,
     "flow_rate": 0.0,
-    "last_flow_peak": 15.87,
-    "peak_lpm_last_soak": 15.87,
+    "last_flow_peak": 0.0,
+    "peak_lpm_last_soak": 0.0,
     "total_water_liters": 334.8
   },
   "feeder": {
-    "tray_level": 65,
+    "tray_level": 45,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "22:31:32",
+    "last_dispensed_ago": "11:26:57",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -27,12 +27,12 @@
   "growing": {
     "emoji": "\ud83c\udf36\ufe0f",
     "plant": "Peppers",
-    "days_since_sown": 167,
+    "days_since_sown": 182,
     "days_to_harvest": 0,
     "progress_pct": 100
   },
   "weather": {
-    "temp": 54,
+    "temp": 59,
     "condition": "Clear",
     "rain_chance": 0,
     "precip_mm_hr": 0
@@ -44,14 +44,58 @@
   },
   "recent_tx": [
     {
+      "addr": "courtesy pool",
+      "full_addr": "nano_16j9a6wq5kn4eusxoi55ed8hjjgbmkg8esd69neccdxhwik3eohzq3xpdbgi",
+      "courtesy": true,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "13m ago",
+      "active": true,
+      "hash": "F744D2490F96415C465D6BABBC563D099460C06D0F047EE253E60DF776448877"
+    },
+    {
       "addr": "nano_1udkdbd...u4r5s6",
       "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
       "courtesy": false,
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "1d ago",
-      "active": true,
+      "time_ago": "21m ago",
+      "active": false,
+      "hash": "C202F443A811115942A8B826052B011D5DAC4CE147BECBE7D738B0A06128E989"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "22m ago",
+      "active": false,
+      "hash": "DAF877AB5EC0E7CE47FF35FCB061C0685030B439A97A8DDD6238012F947CC2C3"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Watered",
+      "feeder_action": "Dispensed",
+      "time_ago": "8d ago",
+      "active": false,
+      "hash": "BC6FD6ED2B00D489AC83BE0CF59C4DCAC86EE605CA639BD22E6E8AD896CFB3A2"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "16d ago",
+      "active": false,
       "hash": "4E782B6E3B6A8D5580B904A614A60D11A097FE020478D9F9CFC26F393D610AED"
     },
     {
@@ -61,7 +105,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "4d ago",
+      "time_ago": "19d ago",
       "active": false,
       "hash": "07FCE106569554DDB27736E1A8B77F210F0C6B4C9B3459898A9AD3A29E9D7692"
     },
@@ -72,7 +116,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "4d ago",
+      "time_ago": "19d ago",
       "active": false,
       "hash": "CED1993CC632C5E039DC45544477A9B965038D051D7F7B565A149D85B6254D8F"
     },
@@ -83,7 +127,7 @@
       "amount": 0.1,
       "garden_action": "Watered",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "33d ago",
       "active": false,
       "hash": "98F76B1A9E77269BDA9B8D42473931753F92002746B8ACA2ABBD5FF16D8E6D91"
     },
@@ -94,7 +138,7 @@
       "amount": 0.1,
       "garden_action": "Watered",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "33d ago",
       "active": false,
       "hash": "35A7FC13E3FC66D5F5A0B987F1252AE865770DD416BBCC3FCBAECCD430C5655E"
     },
@@ -105,53 +149,9 @@
       "amount": 0.1,
       "garden_action": "Watered",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "33d ago",
       "active": false,
       "hash": "31D91ED890EDE77AEB67647D253ABF0793D0340E09A351E30F6B56EE5976A775"
-    },
-    {
-      "addr": "nano_1udkdbd...u4r5s6",
-      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
-      "courtesy": false,
-      "amount": 0.1,
-      "garden_action": "Watered",
-      "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
-      "active": false,
-      "hash": "CC0DF0102DA12BCE8B0FE69B7586892F3F9EA0AF2761B363105027C80797B1B9"
-    },
-    {
-      "addr": "nano_3gu11ai...pd3ooj",
-      "full_addr": "nano_3gu11aicu8suz58w1ss649ps7o1z9tfpx4jhr5zr4y8ksmrn4y4g66pd3ooj",
-      "courtesy": false,
-      "amount": 0.1,
-      "garden_action": "Saved",
-      "feeder_action": "Dispensed",
-      "time_ago": "41d ago",
-      "active": false,
-      "hash": "EBB00722EFB4A8042FCAD4E185AD5331348F22560EE6008F91943D528F745841"
-    },
-    {
-      "addr": "courtesy pool",
-      "full_addr": "nano_16j9a6wq5kn4eusxoi55ed8hjjgbmkg8esd69neccdxhwik3eohzq3xpdbgi",
-      "courtesy": true,
-      "amount": 0.1,
-      "garden_action": "Saved",
-      "feeder_action": "Dispensed",
-      "time_ago": "42d ago",
-      "active": false,
-      "hash": "435A22B4B601C0751D850EF9E8E58BFC9C95C2AF9AA9E431D9ACE7E48A571B49"
-    },
-    {
-      "addr": "courtesy pool",
-      "full_addr": "nano_16j9a6wq5kn4eusxoi55ed8hjjgbmkg8esd69neccdxhwik3eohzq3xpdbgi",
-      "courtesy": true,
-      "amount": 0.1,
-      "garden_action": "Watered",
-      "feeder_action": "Dispensed",
-      "time_ago": "46d ago",
-      "active": false,
-      "hash": "2C9728F6490BD7F5E6CDD8B70F0FC9B942060FD10B79B7615EB27C22AECD4E32"
     }
   ]
 }
