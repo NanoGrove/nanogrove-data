@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T17:20:15Z",
+  "updated_at": "2026-11-30T17:20:40Z",
   "treasury": {
-    "total_donated": 39.1844,
-    "tx_count": 186,
+    "total_donated": 39.2844,
+    "tx_count": 187,
     "courtesy_total": 2.0,
     "courtesy_count": 20
   },
   "garden": {
-    "soil_moisture": 34,
+    "soil_moisture": 35,
     "valve_status": "closed",
     "last_watered_ago": "Nov 21 21:57:05",
     "last_watered_volume": 0.0,
@@ -17,9 +17,9 @@
     "total_water_liters": 334.8
   },
   "feeder": {
-    "tray_level": 25,
+    "tray_level": 20,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "12:20:08",
+    "last_dispensed_ago": "12:20:32",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -52,6 +52,17 @@
       "feeder_action": "Dispensed",
       "time_ago": "3s ago",
       "active": true,
+      "hash": "C6B4E2446C2ACA8CD7DCBE15FF3139FEE45347C4388FE6F0C6BBD7B6441C83EF"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "28s ago",
+      "active": false,
       "hash": "3156FA853394280BE1DA84977DE31EA5947804B55C787BD73DA5719C2596872F"
     },
     {
@@ -83,7 +94,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "2m ago",
+      "time_ago": "3m ago",
       "active": false,
       "hash": "FF1DC90E1A9CB34E47B205B57072E3013AB0A699A50CEC8867AB85F7A10BDF0A"
     },
@@ -141,17 +152,6 @@
       "time_ago": "16d ago",
       "active": false,
       "hash": "4E782B6E3B6A8D5580B904A614A60D11A097FE020478D9F9CFC26F393D610AED"
-    },
-    {
-      "addr": "courtesy pool",
-      "full_addr": "nano_16j9a6wq5kn4eusxoi55ed8hjjgbmkg8esd69neccdxhwik3eohzq3xpdbgi",
-      "courtesy": true,
-      "amount": 0.1,
-      "garden_action": "Saved",
-      "feeder_action": "Dispensed",
-      "time_ago": "19d ago",
-      "active": false,
-      "hash": "07FCE106569554DDB27736E1A8B77F210F0C6B4C9B3459898A9AD3A29E9D7692"
     }
   ]
 }
