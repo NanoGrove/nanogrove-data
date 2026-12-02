@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:56:03Z",
+  "updated_at": "2026-12-02T22:58:03Z",
   "treasury": {
     "total_donated": 40.0844,
     "tx_count": 195,
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "1h ago",
+      "time_ago": "2h ago",
       "active": true,
       "hash": "00835F7FEAA12F0E6C872E7CB95F27B8795AC0C487EDE9D9C125E60E23CADDA0"
     },
