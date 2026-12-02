@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T20:56:02Z",
+  "updated_at": "2026-12-02T20:56:59Z",
   "treasury": {
-    "total_donated": 39.9844,
+    "total_donated": 40.0844,
     "tx_count": 194,
     "courtesy_total": 2.0,
     "courtesy_count": 20
@@ -17,9 +17,9 @@
     "total_water_liters": 334.8
   },
   "feeder": {
-    "tray_level": 45,
+    "tray_level": 40,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "13:37:16",
+    "last_dispensed_ago": "15:56:50",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "2d ago",
+      "time_ago": "5s ago",
       "active": true,
       "hash": "223B1DF6B620F3635EDE85DDEB125BCEAE3C9013A552F74E3C82CFFF8CD1A2D1"
     },
