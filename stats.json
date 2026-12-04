@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:46:02Z",
+  "updated_at": "2026-12-04T16:48:02Z",
   "treasury": {
     "total_donated": 40.0844,
     "tx_count": 195,
@@ -39,7 +39,7 @@
   },
   "card_support": {
     "usd_net": 0.67,
-    "stale": true,
+    "stale": false,
     "enabled": true
   },
   "recent_tx": [
