@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:56:02Z",
+  "updated_at": "2026-12-04T21:00:02Z",
   "treasury": {
     "total_donated": 40.0844,
     "tx_count": 195,
@@ -33,7 +33,7 @@
   },
   "weather": {
     "temp": 62,
-    "condition": "Partly Cloudy",
+    "condition": "Overcast",
     "rain_chance": 0,
     "precip_mm_hr": 0
   },
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "1d ago",
+      "time_ago": "2d ago",
       "active": true,
       "hash": "00835F7FEAA12F0E6C872E7CB95F27B8795AC0C487EDE9D9C125E60E23CADDA0"
     },
