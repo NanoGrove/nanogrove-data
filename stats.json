@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:08:02Z",
+  "updated_at": "2026-12-08T18:12:03Z",
   "treasury": {
     "total_donated": 40.0844,
     "tx_count": 195,
@@ -7,7 +7,7 @@
     "courtesy_count": 21
   },
   "garden": {
-    "soil_moisture": 33,
+    "soil_moisture": 34,
     "valve_status": "closed",
     "last_watered_ago": "Nov 21 21:57:05",
     "last_watered_volume": 0.0,
@@ -105,7 +105,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "7d ago",
+      "time_ago": "8d ago",
       "active": false,
       "hash": "E2208362BF2EB39BE05A44EDE32CA4DDAA1030CC65CF58EBF4BD5FAA074FF72B"
     },
