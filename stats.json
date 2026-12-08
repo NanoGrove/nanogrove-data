@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:58:03Z",
+  "updated_at": "2026-12-08T05:00:02Z",
   "treasury": {
     "total_donated": 40.0844,
     "tx_count": 195,
@@ -27,7 +27,7 @@
   "growing": {
     "emoji": "\ud83c\udf36\ufe0f",
     "plant": "Peppers",
-    "days_since_sown": 189,
+    "days_since_sown": 190,
     "days_to_harvest": 0,
     "progress_pct": 100
   },
