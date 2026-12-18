@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:18:05Z",
+  "updated_at": "2026-12-18T21:18:11Z",
   "treasury": {
     "total_donated": 40.4844,
     "tx_count": 198,
@@ -17,9 +17,9 @@
     "total_water_liters": 334.8
   },
   "feeder": {
-    "tray_level": 25,
+    "tray_level": 20,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "16:17:58",
+    "last_dispensed_ago": "16:18:03",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "3s ago",
+      "time_ago": "4s ago",
       "active": true,
       "hash": "F498733D0179944DEAAB1650145B8AF1A3003DA695980A2C9BB5155A265A14AA"
     },
@@ -61,7 +61,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "4h ago",
+      "time_ago": "9s ago",
       "active": false,
       "hash": "4F0EB58D1763CBDBADFC7CAE7DE3EC6A93BB7741B2E921CDF877CA75B8D20A4C"
     },
@@ -72,7 +72,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "9d ago",
+      "time_ago": "4h ago",
       "active": false,
       "hash": "A04A82C6C51A9CEC008EB7CE5BD6270B2DA1E58F5B36D9FCBB0ADE3977DB1844"
     },
@@ -83,7 +83,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "16d ago",
+      "time_ago": "9d ago",
       "active": false,
       "hash": "00835F7FEAA12F0E6C872E7CB95F27B8795AC0C487EDE9D9C125E60E23CADDA0"
     },
@@ -94,7 +94,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "16d ago",
       "active": false,
       "hash": "223B1DF6B620F3635EDE85DDEB125BCEAE3C9013A552F74E3C82CFFF8CD1A2D1"
     },
