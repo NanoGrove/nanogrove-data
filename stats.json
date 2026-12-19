@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:18:03Z",
+  "updated_at": "2026-12-19T18:20:02Z",
   "treasury": {
     "total_donated": 40.4844,
     "tx_count": 199,
@@ -50,7 +50,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "20h ago",
+      "time_ago": "21h ago",
       "active": true,
       "hash": "13D39CEA73454F141638396691DB3454B80C8042A60E17B764AB8E0B3E963584"
     },
@@ -127,7 +127,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "19d ago",
       "active": false,
       "hash": "E9B6A1B20C996832786D3F3C6EAA9DA9621193C78B83CC09D560AC29C78B061E"
     },
@@ -138,7 +138,7 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "18d ago",
+      "time_ago": "19d ago",
       "active": false,
       "hash": "07C91C9A70B2BE6963B9246606509A62375822A1B527D5638DEAD0CF1446B6BB"
     },
