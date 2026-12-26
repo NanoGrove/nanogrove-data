@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T02:08:02Z",
+  "updated_at": "2026-12-26T02:08:56Z",
   "treasury": {
-    "total_donated": 40.5844,
-    "tx_count": 200,
+    "total_donated": 40.6844,
+    "tx_count": 201,
     "courtesy_total": 2.2,
     "courtesy_count": 22
   },
@@ -17,9 +17,9 @@
     "total_water_liters": 334.8
   },
   "feeder": {
-    "tray_level": 15,
+    "tray_level": 10,
     "last_dispensed_grams": 21,
-    "last_dispensed_ago": "21:04:45",
+    "last_dispensed_ago": "21:08:48",
     "servo_status": "idle",
     "today_seed_grams": 240,
     "today_dispense_cycles": 20
@@ -50,8 +50,19 @@
       "amount": 0.1,
       "garden_action": "Saved",
       "feeder_action": "Dispensed",
-      "time_ago": "3m ago",
+      "time_ago": "4s ago",
       "active": true,
+      "hash": "BAFBE86E684F6CFB9B7508C70BC2933B4B19E7767D919048151DE3F6ECCEBA24"
+    },
+    {
+      "addr": "nano_1udkdbd...u4r5s6",
+      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
+      "courtesy": false,
+      "amount": 0.1,
+      "garden_action": "Saved",
+      "feeder_action": "Dispensed",
+      "time_ago": "4m ago",
+      "active": false,
       "hash": "3CD5807387BF929B768E8893A8AE2F8AEA09F3486F6079CF49531A79B85B1EF3"
     },
     {
@@ -141,17 +152,6 @@
       "time_ago": "25d ago",
       "active": false,
       "hash": "E9B6A1B20C996832786D3F3C6EAA9DA9621193C78B83CC09D560AC29C78B061E"
-    },
-    {
-      "addr": "nano_1udkdbd...u4r5s6",
-      "full_addr": "nano_1udkdbdhwy7pq7d3ntstnsi5jcut3qahi5up6rzt5s7r5r4945f9pbu4r5s6",
-      "courtesy": false,
-      "amount": 0.1,
-      "garden_action": "Saved",
-      "feeder_action": "Dispensed",
-      "time_ago": "25d ago",
-      "active": false,
-      "hash": "07C91C9A70B2BE6963B9246606509A62375822A1B527D5638DEAD0CF1446B6BB"
     }
   ]
 }
