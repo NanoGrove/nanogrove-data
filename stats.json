@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:42:02Z",
+  "updated_at": "2027-01-01T10:46:02Z",
   "treasury": {
     "total_donated": 40.6844,
     "tx_count": 201,
@@ -33,7 +33,7 @@
   },
   "weather": {
     "temp": 26,
-    "condition": "Mostly Clear",
+    "condition": "Overcast",
     "rain_chance": 0,
     "precip_mm_hr": 0
   },
